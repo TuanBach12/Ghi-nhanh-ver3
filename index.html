@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ghi nhanh">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Ghi nhanh</title>
+</head>
+<body>
+<main>
+  <header><div class="r2"></div><h1>Ghi nhanh</h1><div id="hc"></div></header>
+  <nav>
+    <button class="tab active" data-tab="todo">Việc</button>
+    <button class="tab" data-tab="idea">Ý tưởng</button>
+    <button class="tab" data-tab="habit">Thói quen</button>
+    <button class="tab" data-tab="timer">⏳</button>
+  </nav>
+  <section id="lists">
+    <input id="inp" type="text" placeholder="Việc cần làm… rồi Enter" enterkeyhint="done" autocomplete="off">
+    <h2 id="sh"><span id="shn"></span><small id="shc"></small></h2>
+    <ul id="list"></ul>
+    <details id="doneBox"><summary id="doneSum"></summary><ul id="doneList"></ul></details>
+  </section>
+  <section id="timer" hidden>
+    <div id="ft"></div>
+    <canvas id="cv" width="400" height="560"></canvas>
+    <div id="tm">25:00</div>
+    <div id="ask" hidden><p id="at"></p><button id="yes">Xong rồi ✓</button> <button id="no">Chưa</button></div>
+    <button id="go">Bắt đầu 25 phút</button>
+    <p class="hint">Bấm bắt đầu một lần để bật chế độ lắc. Sau đó lắc điện thoại là hẹn giờ.</p>
+  </section>
+  <footer>
+    <button id="th">Giao diện: Tự động</button>
+    <button id="exp">Sao lưu</button>
+    <label>Khôi phục<input id="imp" type="file" accept=".json" hidden></label>
+  </footer>
+</main>
+<button id="fab" aria-label="Thêm mới">+</button>
+<script src="app.js"></script>
+</body>
+</html>
